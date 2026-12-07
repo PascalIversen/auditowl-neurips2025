@@ -272,3 +272,16 @@ url={https://openreview.net/forum?id=xjCJY8Xxcm},
 note={J2C Certification}
 }
 ```
+
+## License
+
+You are welcome to reuse this repository; please cite the paper (see
+[Citation](#citation)) when you do.
+
+- **Code** (`*.py` files and notebooks): [MIT](LICENSE).
+- **Everything else** (the prompts in `auditowl/`, the audit reports and
+  findings in `audits/`, the data under `analysis/` and `studies/`, and the
+  figures): [CC BY 4.0](LICENSE-CC-BY-4.0.txt), which requires attribution.
+
+Quotes from the audited papers and their code inside the audit reports remain
+the property of their authors and are not covered by these licenses.
